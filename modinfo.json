@@ -1,24 +1,24 @@
 {
 	"name": "TDI_Building [Enhanced]",
 	"description": "[h1]Assorted Build Pieces.[/h1]\r\n[list]\r\n[*]An expansion to weaponizing fortifications for tier 2 and 3 vanilla build sets as well (materials and mesh samples are not available for DLC etc.)  Proper hieght crenelations, wall pieces with arrow slits and machicolations (look them up).  The beginning of a new castle build set aiming to fill the whitewashed plaster look most european castles had before they were ruins.\r\n[*]Dirt building pieces.  Foundations and ramps to put together crafted ground areas.  Uses world aligned materials to hopefully blend a bit better.\r\n[*]Some stair rails and ballustrates plus some marble floor pieces.\r\n[*]A complete set of Reinforced Stone build pieces without spikes.  Who puts spikes on their floors? Seriously\r\n[/list]\r\n\r\nAs with probably every build set ever, this works best with LBPR https://steamcommunity.com/sharedfiles/filedetails/?id=1369743238\r\n\r\nDiscord https://discord.gg/h45bTeqNRs\r\n\r\nThis mod is for the Enhanced version.  For the same thing in Legacy, https://steamcommunity.com/sharedfiles/filedetails/?id=3582236554\r\n",
-	"changeNote": "Devkit for 2.1.0",
+	"changeNote": "Recompile for Devkit for 2.2.0",
 	"author": "",
 	"authorUrl": "",
 	"versionMajor": 2,
 	"versionMinor": 0,
-	"versionBuild": 2608190,
+	"versionBuild": 2609100,
 	"bRequiresLoadOnStartup": false,
 	"steamPublishedFileId": "3582236554",
 	"steamTestLivePublishedFileId": "",
 	"steamWorkshopFileIds":
 	{
-		"mainClient": "3723984284"
+		"mainClient": "3723984284",
+		"publicBetaClient": "3786542089"
 	},
 	"steamVisibility": 0,
 	"folderName": "TDI_Building",
-	"devkitRevisionNumber": 1001,
+	"devkitRevisionNumber": 1002,
 	"devkitSnapshotId": 0,
-	"fileSize": 1120141312,
 	"minimumVersion": "Enhanced",
 	"requestedHttpOrigins": []
 }
